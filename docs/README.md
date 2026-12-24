@@ -40,3 +40,8 @@ branch from the same commit of it, once the audit and the brief are in.
   written in `feature/redesign` using it as a reference, not by merging it.
 - `design/` and `references/` are ignored by Git, so worktrees do not contain them. Read
   them from the main checkout.
+
+## Evidence
+
+Screenshots and measurements live in `docs/evidence/<phase>/`, outside `src/` and
+`public/`, so they are never deployed. They must not contain private information.

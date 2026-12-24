@@ -1,0 +1,388 @@
+{
+ "viewports": {
+  "1920x1080": {
+   "h": 12234,
+   "screens": 11.3,
+   "overflowX": 0,
+   "h1": "80px",
+   "h1lines": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "heroH": 1080,
+   "sections": {
+    "scale": 227,
+    "about": 1162,
+    "principles": 2547,
+    "experience": 1784,
+    "education": 600,
+    "languages": 358,
+    "certifications": 812,
+    "skills": 2487,
+    "contact": 1080
+   },
+   "navActive": [
+    "scale@0=About | André Ruiz · About",
+    "scale@0.5=About | André Ruiz · About",
+    "about@0=About | André Ruiz · About",
+    "about@0.5=About | André Ruiz · About",
+    "principles@0=Principles | André Ruiz · Principles",
+    "principles@0.5=Principles | André Ruiz · Principles",
+    "experience@0=Experience | André Ruiz · Experience",
+    "experience@0.5=Experience | André Ruiz · Experience",
+    "education@0=undefined | André Ruiz · Languages",
+    "education@0.5=undefined | André Ruiz · Languages",
+    "languages@0=undefined | André Ruiz · Languages",
+    "languages@0.5=undefined | André Ruiz · Languages",
+    "certifications@0=Certifications | André Ruiz · Certifications",
+    "certifications@0.5=Certifications | André Ruiz · Certifications",
+    "skills@0=Skills | André Ruiz · Skills",
+    "skills@0.5=Skills | André Ruiz · Skills",
+    "contact@0=undefined | André Ruiz · Contact",
+    "contact@0.5=undefined | André Ruiz · Contact"
+   ],
+   "targetsUnder44px": [],
+   "consoleErrors": [],
+   "failedRequests": []
+  },
+  "1440x900": {
+   "h": 11866,
+   "screens": 13.2,
+   "overflowX": 0,
+   "h1": "80px",
+   "h1lines": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "heroH": 900,
+   "sections": {
+    "scale": 227,
+    "about": 1162,
+    "principles": 2540,
+    "experience": 1784,
+    "education": 600,
+    "languages": 358,
+    "certifications": 812,
+    "skills": 2487,
+    "contact": 900
+   },
+   "navActive": [
+    "scale@0=About | André Ruiz · About",
+    "scale@0.5=About | André Ruiz · About",
+    "about@0=About | André Ruiz · About",
+    "about@0.5=About | André Ruiz · About",
+    "principles@0=Principles | André Ruiz · Principles",
+    "principles@0.5=Principles | André Ruiz · Principles",
+    "experience@0=Experience | André Ruiz · Experience",
+    "experience@0.5=Experience | André Ruiz · Experience",
+    "education@0=Education | André Ruiz · Education",
+    "education@0.5=Education | André Ruiz · Education",
+    "languages@0=undefined | André Ruiz · Languages",
+    "languages@0.5=undefined | André Ruiz · Languages",
+    "certifications@0=Certifications | André Ruiz · Certifications",
+    "certifications@0.5=Certifications | André Ruiz · Certifications",
+    "skills@0=Skills | André Ruiz · Skills",
+    "skills@0.5=Skills | André Ruiz · Skills",
+    "contact@0=undefined | André Ruiz · Contact",
+    "contact@0.5=undefined | André Ruiz · Contact"
+   ],
+   "targetsUnder44px": [],
+   "consoleErrors": [],
+   "failedRequests": []
+  },
+  "1366x768": {
+   "h": 11674,
+   "screens": 15.2,
+   "overflowX": 0,
+   "h1": "76.496px",
+   "h1lines": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "heroH": 828,
+   "sections": {
+    "scale": 223,
+    "about": 1156,
+    "principles": 2571,
+    "experience": 1782,
+    "education": 598,
+    "languages": 358,
+    "certifications": 810,
+    "skills": 2484,
+    "contact": 768
+   },
+   "navActive": [
+    "scale@0=About | André Ruiz · About",
+    "scale@0.5=About | André Ruiz · About",
+    "about@0=About | André Ruiz · About",
+    "about@0.5=About | André Ruiz · About",
+    "principles@0=Principles | André Ruiz · Principles",
+    "principles@0.5=Principles | André Ruiz · Principles",
+    "experience@0=Experience | André Ruiz · Experience",
+    "experience@0.5=Experience | André Ruiz · Experience",
+    "education@0=Education | André Ruiz · Education",
+    "education@0.5=Education | André Ruiz · Education",
+    "languages@0=undefined | André Ruiz · Languages",
+    "languages@0.5=undefined | André Ruiz · Languages",
+    "certifications@0=Certifications | André Ruiz · Certifications",
+    "certifications@0.5=Certifications | André Ruiz · Certifications",
+    "skills@0=Skills | André Ruiz · Skills",
+    "skills@0.5=Skills | André Ruiz · Skills",
+    "contact@0=undefined | André Ruiz · Contact",
+    "contact@0.5=undefined | André Ruiz · Contact"
+   ],
+   "targetsUnder44px": [],
+   "consoleErrors": [],
+   "failedRequests": []
+  },
+  "768x1024": {
+   "h": 11270,
+   "screens": 11,
+   "overflowX": 0,
+   "h1": "56px",
+   "h1lines": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "heroH": 1024,
+   "sections": {
+    "scale": 916,
+    "about": 1202,
+    "principles": 1585,
+    "experience": 1631,
+    "education": 530,
+    "languages": 318,
+    "certifications": 761,
+    "skills": 2204,
+    "contact": 1024
+   },
+   "navActive": [
+    "scale@0=About | André Ruiz · About",
+    "scale@0.5=About | André Ruiz · About",
+    "about@0=About | André Ruiz · About",
+    "about@0.5=About | André Ruiz · About",
+    "principles@0=Principles | André Ruiz · Principles",
+    "principles@0.5=Principles | André Ruiz · Principles",
+    "experience@0=Experience | André Ruiz · Experience",
+    "experience@0.5=Experience | André Ruiz · Experience",
+    "education@0=undefined | André Ruiz · Languages",
+    "education@0.5=undefined | André Ruiz · Languages",
+    "languages@0=undefined | André Ruiz · Languages",
+    "languages@0.5=undefined | André Ruiz · Languages",
+    "certifications@0=Certifications | André Ruiz · Certifications",
+    "certifications@0.5=Certifications | André Ruiz · Certifications",
+    "skills@0=Skills | André Ruiz · Skills",
+    "skills@0.5=Skills | André Ruiz · Skills",
+    "contact@0=undefined | André Ruiz · Contact",
+    "contact@0.5=undefined | André Ruiz · Contact"
+   ],
+   "targetsUnder44px": [],
+   "consoleErrors": [],
+   "failedRequests": []
+  },
+  "390x844": {
+   "h": 13427,
+   "screens": 15.9,
+   "overflowX": 0,
+   "h1": "38.22px",
+   "h1lines": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "heroH": 844,
+   "sections": {
+    "scale": 916,
+    "about": 1561,
+    "principles": 1964,
+    "experience": 2294,
+    "education": 735,
+    "languages": 318,
+    "certifications": 772,
+    "skills": 3103,
+    "contact": 844
+   },
+   "navActive": [
+    "scale@0=undefined | André Ruiz",
+    "scale@0.5=undefined | André Ruiz",
+    "about@0=About | André Ruiz · About",
+    "about@0.5=About | André Ruiz · About",
+    "principles@0=Principles | André Ruiz · Principles",
+    "principles@0.5=Principles | André Ruiz · Principles",
+    "experience@0=Experience | André Ruiz · Experience",
+    "experience@0.5=Experience | André Ruiz · Experience",
+    "education@0=Education | André Ruiz · Education",
+    "education@0.5=Education | André Ruiz · Education",
+    "languages@0=undefined | André Ruiz · Languages",
+    "languages@0.5=undefined | André Ruiz · Languages",
+    "certifications@0=Certifications | André Ruiz · Certifications",
+    "certifications@0.5=Certifications | André Ruiz · Certifications",
+    "skills@0=Skills | André Ruiz · Skills",
+    "skills@0.5=Skills | André Ruiz · Skills",
+    "contact@0=undefined | André Ruiz · Contact",
+    "contact@0.5=undefined | André Ruiz · Contact"
+   ],
+   "targetsUnder44px": [],
+   "consoleErrors": [],
+   "failedRequests": []
+  },
+  "375x812": {
+   "h": 13545,
+   "screens": 16.7,
+   "overflowX": 0,
+   "h1": "36.75px",
+   "h1lines": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "heroH": 812,
+   "sections": {
+    "scale": 916,
+    "about": 1556,
+    "principles": 1994,
+    "experience": 2418,
+    "education": 732,
+    "languages": 318,
+    "certifications": 771,
+    "skills": 3128,
+    "contact": 812
+   },
+   "navActive": [
+    "scale@0=undefined | André Ruiz",
+    "scale@0.5=undefined | André Ruiz",
+    "about@0=About | André Ruiz · About",
+    "about@0.5=About | André Ruiz · About",
+    "principles@0=Principles | André Ruiz · Principles",
+    "principles@0.5=Principles | André Ruiz · Principles",
+    "experience@0=Experience | André Ruiz · Experience",
+    "experience@0.5=Experience | André Ruiz · Experience",
+    "education@0=Education | André Ruiz · Education",
+    "education@0.5=Education | André Ruiz · Education",
+    "languages@0=undefined | André Ruiz · Languages",
+    "languages@0.5=undefined | André Ruiz · Languages",
+    "certifications@0=Certifications | André Ruiz · Certifications",
+    "certifications@0.5=Certifications | André Ruiz · Certifications",
+    "skills@0=Skills | André Ruiz · Skills",
+    "skills@0.5=Skills | André Ruiz · Skills",
+    "contact@0=undefined | André Ruiz · Contact",
+    "contact@0.5=undefined | André Ruiz · Contact"
+   ],
+   "targetsUnder44px": [],
+   "consoleErrors": [],
+   "failedRequests": []
+  }
+ },
+ "lighthouse": {
+  "m1": {
+   "formFactor": "mobile",
+   "version": "13.9.1",
+   "url": "https://andrers.dev/",
+   "scores": {
+    "performance": 100,
+    "accessibility": 96,
+    "best-practices": 100,
+    "seo": 100,
+    "agentic-browsing": 50
+   },
+   "metrics": {
+    "first-contentful-paint": 1089.277,
+    "largest-contentful-paint": 1089.277,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1332.025,
+    "total-byte-weight": 193915
+   }
+  },
+  "m2": {
+   "formFactor": "mobile",
+   "version": "13.9.1",
+   "url": "https://andrers.dev/",
+   "scores": {
+    "performance": 100,
+    "accessibility": 96,
+    "best-practices": 100,
+    "seo": 100,
+    "agentic-browsing": 50
+   },
+   "metrics": {
+    "first-contentful-paint": 1085.691,
+    "largest-contentful-paint": 1085.691,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1144.124,
+    "total-byte-weight": 193948
+   }
+  },
+  "m3": {
+   "formFactor": "mobile",
+   "version": "13.9.1",
+   "url": "https://andrers.dev/",
+   "scores": {
+    "performance": 100,
+    "accessibility": 96,
+    "best-practices": 100,
+    "seo": 100,
+    "agentic-browsing": 50
+   },
+   "metrics": {
+    "first-contentful-paint": 1054.345,
+    "largest-contentful-paint": 1054.345,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1109.675,
+    "total-byte-weight": 193996
+   }
+  },
+  "d1": {
+   "formFactor": "desktop",
+   "version": "13.9.1",
+   "url": "https://andrers.dev/",
+   "scores": {
+    "performance": 100,
+    "accessibility": 96,
+    "best-practices": 100,
+    "seo": 100,
+    "agentic-browsing": 50
+   },
+   "metrics": {
+    "first-contentful-paint": 543.788,
+    "largest-contentful-paint": 543.788,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 558.323,
+    "total-byte-weight": 193911
+   }
+  },
+  "d2": {
+   "formFactor": "desktop",
+   "version": "13.9.1",
+   "url": "https://andrers.dev/",
+   "scores": {
+    "performance": 100,
+    "accessibility": 96,
+    "best-practices": 100,
+    "seo": 100,
+    "agentic-browsing": 50
+   },
+   "metrics": {
+    "first-contentful-paint": 549.499,
+    "largest-contentful-paint": 549.499,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 549.499,
+    "total-byte-weight": 193933
+   }
+  }
+ }
+}
