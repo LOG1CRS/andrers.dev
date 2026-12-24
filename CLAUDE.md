@@ -84,9 +84,11 @@ The primary audience is recruiters, hiring managers, technology leaders, and pot
 
 The site should feel personal, technically credible, product-oriented, and professional without sounding corporate, exaggerated, or overly promotional.
 
-The page contains nine sections:
+The original page, on `main`, contains nine sections:
 
 `Hero` · `Scale` · `About` · `Principles` · `Experience` · `Education` · `Certifications` · `Skills` · `Contact`
+
+The redesign is not bound to them: sections may be merged, reordered or removed as long as no approved fact is lost. [docs/CREATIVE_BRIEF.md](docs/CREATIVE_BRIEF.md) defines its goals, facts and limits, and prevails over this section if they differ.
 
 Across the site, the three recurring ideas are **Data, Product, and Impact**: using reliable data as a foundation for action, building the right products around real needs, and judging success by the change those products create.
 
