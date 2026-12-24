@@ -3,6 +3,8 @@
 Behavioral guidelines for working in this repo. Merge with any task-specific
 instructions the user gives in a session.
 
+Shared standards for every agent in this repo: @AGENTS.md
+
 **Tradeoff:** These guidelines bias toward caution over speed. For trivial tasks, use
 judgment.
 
