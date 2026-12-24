@@ -19,18 +19,18 @@ phase is carried out, never before: if a file is missing, that phase has not hap
 | `FINAL_REVIEW.md`          | Final creative and functional review                    | Final review         | `feature/redesign` |
 | `RELEASE_CHECKLIST.md`     | Checks required before deploying                        | Release              | `feature/redesign` |
 
-## Branches and worktrees (proposed)
+## Branches and worktrees
 
 `main` stays at the original version (`1500f9a`) until the redesign is approved for
 release. Shared documents are committed to `feature/redesign`, and both prototypes
-branch from the same commit of it, once the audit and the brief are in.
+branch from the same commit of it.
 
-| Branch             | Worktree                 | Port | Contents                         |
-| ------------------ | ------------------------ | ---- | -------------------------------- |
-| `main`             | `../andrers-dev`         | 3000 | Original site, untouched         |
-| `prototype/opus`   | `../andrers-dev-opus`    | 3001 | Opus proposal                    |
-| `prototype/astra`  | `../andrers-dev-astra`   | 3002 | Astra proposal                   |
-| `feature/redesign` | `../andrers-dev-redesign` | 3003 | Shared documents, production code |
+| Branch             | Worktree               | Port | Contents                          |
+| ------------------ | ---------------------- | ---- | --------------------------------- |
+| `main`             | None, kept as is       |      | Original site, untouched          |
+| `feature/redesign` | `../andrers-dev`       | 3000 | Shared documents, production code |
+| `prototype/opus`   | `../andrers-dev-opus`  | 3001 | Opus proposal                     |
+| `prototype/astra`  | `../andrers-dev-astra` | 3002 | Astra proposal                    |
 
 - Worktrees sit next to the repo, not inside it: `tsconfig.json` includes `**/*.ts`, so
   a nested one would be type checked together with the app.
@@ -38,8 +38,8 @@ branch from the same commit of it, once the audit and the brief are in.
 - Each agent writes only in its own prototype branch.
 - The approved prototype is frozen with a tag, `prototype-approved`. Production code is
   written in `feature/redesign` using it as a reference, not by merging it.
-- `design/` and `references/` are ignored by Git, so worktrees do not contain them. Read
-  them from the main checkout.
+- `design/` and `references/` are ignored by Git. `references/` is copied into both
+  prototype worktrees; `design/` holds the previous design and stays in the main checkout.
 
 ## Evidence
 
