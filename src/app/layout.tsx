@@ -1,12 +1,13 @@
 import type { Metadata, Viewport } from "next";
-import { Inter } from "next/font/google";
+import { Anybody } from "next/font/google";
 import { person } from "@/lib/content";
-import "./globals.css";
+import "@/prototype/styles.css";
 
-const inter = Inter({
+const font = Anybody({
   subsets: ["latin"],
+  axes: ["wdth"],
   display: "swap",
-  variable: "--font-inter",
+  variable: "--font",
 });
 
 const description =
@@ -47,7 +48,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#000509",
+  themeColor: "#01060b",
   colorScheme: "dark",
 };
 
@@ -55,18 +56,16 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={inter.variable}>
-      <head>
-        {/* without JS the reveals would never be triggered — show everything */}
+    <html lang="en" className={font.variable}>
+      <body>
+        {children}
+        {/* the scene needs JavaScript; without it the page keeps a still of the same hall */}
         <noscript>
-          <style>{`.reveal{opacity:1!important;transform:none!important;filter:none!important}
-.sec .sec-k::after{transform:scaleX(1)!important}
-.role-rail{transform:scaleY(1)!important}
-.fig .rl{transform:translateY(calc(var(--d) * -1em))!important}
-.fig .plus{opacity:1!important}`}</style>
+          <style>{`body::before{background:#01060b url(/prototype/hall-wide.webp) center/cover}
+@media (max-aspect-ratio:85/100){body::before{background-image:url(/prototype/hall-tall.webp)}}
+.bar-menu{display:none!important}`}</style>
         </noscript>
-      </head>
-      <body>{children}</body>
+      </body>
     </html>
   );
 }
